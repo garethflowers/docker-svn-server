@@ -1,4 +1,4 @@
-FROM alpine:3.23.3
+FROM alpine:3.25.0
 
 CMD [ "/usr/bin/svnserve", "--daemon", "--foreground", "--root", "/var/opt/svn" ]
 EXPOSE 3690
@@ -7,5 +7,5 @@ VOLUME [ "/var/opt/svn" ]
 WORKDIR /var/opt/svn
 
 RUN apk add --no-cache \
-	subversion==1.14.5-r1 \
-	wget==1.25.0-r2
+	subversion==1.14.5-r2 \
+	wget==1.25.0-r3
